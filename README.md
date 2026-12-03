@@ -4,7 +4,7 @@ SafeCopy 是一款面向摄影师、剪辑师和现场素材管理人员的免�
 
 ## 下载
 
-前往 [GitHub Releases](https://github.com/citizenLAU/SafeCopy/releases) 获取适用于 Apple 芯片 Mac 的安装包。安装时打开 DMG，把 SafeCopy 拖入「应用程序」。
+前往 [GitHub Releases](https://github.com/citizenLAU/SafeCopy/releases/latest)，在 Assets 中下载适用于 Apple 芯片 Mac 的 SafeCopy ZIP。解压后，把 SafeCopy 拖入「应用程序」。
 
 ## 更新
 
