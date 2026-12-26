@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English** · [Español](README.es.md)
 
-[**Download SafeCopy 1.1.0 for Mac**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg) · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0)
+[**Download SafeCopy 1.1.0 (build 10) for Mac**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)
 
 Apple silicon · macOS 12 or later · Notarized by Apple · **Free, no account required**
 
@@ -46,6 +46,8 @@ Search the **Library** before you reach for a cable. Scan folders on older drive
 
 Reconnect the original card and drive. Review the interrupted jobs. SafeCopy skips files that still match, copies incomplete files again from the beginning and verifies the results.
 
+**Build 10** records temporary files earlier during recovery. If the app quits again, SafeCopy can more reliably identify and clean up its own empty files. It leaves files of uncertain origin in place.
+
 ![Resume interrupted jobs after reconnecting the original devices](images/1.1.0/en-US/recovery.png)
 
 With a complete local verification record, you can check a backup again without the camera card. If a file is missing or damaged, reconnect the original media to repair eligible files. SafeCopy keeps the displaced copy.
@@ -61,10 +63,10 @@ Select jobs by date and export HTML or JSON with file locations and verification
 
 ## Try it without a card
 
-1. [Download the DMG](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg) and drag SafeCopy into Applications.
+1. [Download the DMG](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) and drag SafeCopy into Applications.
 2. Follow the copy guide with sample files. Find the same clips in the Library, then open the report.
-3. Already on the GitHub edition? Check for updates in Settings. If you installed from the [Mac App Store](https://apps.apple.com/app/id6834344181), update there. The two editions may store local records separately.
+3. Using the GitHub edition? Check for updates in Settings. If you have 1.1.0 (build 9), the updater sees the same version number and won’t prompt you. Wait for copying and verification to finish, quit SafeCopy, then use the DMG above to replace the app. If you installed from the [Mac App Store](https://apps.apple.com/app/id6834344181), update there. The two editions may store local records separately.
 
-[ZIP download](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.zip) · [Support](https://citizenlau.github.io/safecopy-support/support/) · [Feedback](https://github.com/citizenLAU/safecopy-support/issues) · [Privacy](https://citizenlau.github.io/safecopy-support/privacy/)
+[ZIP download](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [Support](https://citizenlau.github.io/safecopy-support/support/) · [Feedback](https://github.com/citizenLAU/safecopy-support/issues) · [Privacy](https://citizenlau.github.io/safecopy-support/privacy/)
 
 Screenshots show sample jobs. Speeds are illustrative. This repository hosts downloads and release notes. Choose **Watch → Custom → Releases** for update notifications.

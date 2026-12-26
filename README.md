@@ -1,6 +1,6 @@
 # SafeCopy · 给摄影师的 Mac 拷卡工具
 
-[**下载 SafeCopy 1.1.0（DMG）**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg)　·　[这次更新了什么](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0)　·　[繁體中文](README.zh-Hant.md)　[English](README.en.md)　[Español](README.es.md)
+[**下载 SafeCopy 1.1.0（10）· DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg)　·　[这次更新了什么](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)　·　[繁體中文](README.zh-Hant.md)　[English](README.en.md)　[Español](README.es.md)
 
 Apple 芯片 Mac · macOS 12 或更高版本 · 已通过 Apple 公证 · **免费，无需注册**
 
@@ -60,6 +60,8 @@ SafeCopy 会读回备份里的文件，逐个跟源文件的校验值比对。�
 
 接回原卡和原盘，点「检查并恢复」。已经拷完、内容一致的文件会跳过，没拷完的单个文件从头拷，最后再校验。整批任务不用从第一条重新来。
 
+**1.1.0（10）** 会更早记下这次续传用了哪个临时文件。哪怕中途又强退了一次，继续任务时也更容易认出并清理自己留下的空文件。无法确认归属的文件，SafeCopy 会留在原处。
+
 ![重新打开 SafeCopy 后，可检查上次意外中断的四项任务并恢复](images/1.1.0/zh-Hans/recovery.png)
 
 **交完盘，过一阵子想再检查一次也可以。** 如果本地报告保留了完整校验记录，只接备份盘就能「重新验证备份」。发现文件缺失或内容不一致，接回原素材，符合条件的文件可以单独补拷。已有的异常副本会保留。
@@ -87,12 +89,12 @@ SafeCopy 会读回备份里的文件，逐个跟源文件的校验值比对。�
 
 ## 手边没卡，也可以先试一遍
 
-1. [**下载 SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg)，打开 DMG，把 SafeCopy 拖到「应用程序」。
+1. [**下载 SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg)，打开 DMG，把 SafeCopy 拖到「应用程序」。
 2. 打开「拷卡引导」，用示例素材试一次两卡双备份。练习不会改动你的真卡。
 3. 接着去「素材库」找回一条镜头，再到「报告」看它当时拷去了哪块盘。
 
-**已经在用？** GitHub 版可在「设置 → 版本更新」检查更新，也可以退出后用新版覆盖原应用。通过 [Mac App Store](https://apps.apple.com/app/id6834344181) 安装的用户请在商店更新。两种渠道的本地记录可能分开存放，建议沿用原渠道。
+**已经在用 GitHub 版？** 旧版可在「设置 → 版本更新」检查更新。如果你装的是 1.1.0（9），两个版本都叫 1.1.0，应用内不会提示这次更新。等拷贝和校验结束，退出 SafeCopy，用上面的 DMG 替换原应用即可。通过 [Mac App Store](https://apps.apple.com/app/id6834344181) 安装的用户请在商店更新。两种渠道的本地记录可能分开存放，建议沿用原渠道。
 
-[备用 ZIP 下载](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.zip) · [使用帮助](https://citizenlau.github.io/safecopy-support/support/) · [反馈问题](https://github.com/citizenLAU/safecopy-support/issues) · [隐私政策](https://citizenlau.github.io/safecopy-support/privacy/)
+[备用 ZIP 下载](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [使用帮助](https://citizenlau.github.io/safecopy-support/support/) · [反馈问题](https://github.com/citizenLAU/safecopy-support/issues) · [隐私政策](https://citizenlau.github.io/safecopy-support/privacy/)
 
 截图使用示例素材，图中速度仅用于演示。这个仓库用来发布安装包和更新说明。想收到新版通知，可以点 **Watch → Custom → Releases**。

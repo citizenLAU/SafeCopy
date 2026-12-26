@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
 
-[**Descargar SafeCopy 1.1.0 (DMG)**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg) · [Novedades de esta versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0)
+[**Descargar SafeCopy 1.1.0 (compilación 10) · DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [Novedades de esta versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)
 
 Mac con chip de Apple · macOS 12 o posterior · App notarizada por Apple · **Gratis y sin registro**
 
@@ -52,6 +52,8 @@ También funciona con proyectos anteriores. Escanea las carpetas una vez o impor
 
 Vuelve a conectar la tarjeta y el disco originales y pulsa «Comprobar y reanudar». SafeCopy conserva los archivos que coinciden, vuelve a copiar desde el principio los que quedaron a medias y al final verifica todos los archivos.
 
+**La compilación 10** registra antes los archivos temporales al reanudar una copia. Si la app vuelve a cerrarse inesperadamente, puede identificar y eliminar con mayor fiabilidad los archivos vacíos que creó. Conserva los archivos cuyo origen no puede confirmar.
+
 ![Al abrir SafeCopy puedes revisar y reanudar las cuatro tareas interrumpidas](images/1.1.0/es-ES/recovery.png)
 
 **Puedes comprobar la copia meses después.** Si el informe local conserva todas las sumas de verificación, basta con conectar el disco de destino y elegir «Volver a verificar la copia». Si falta un archivo o se ha dañado, conecta el original. Cuando sea posible, «Reparar archivo» te permitirá copiar solo ese archivo y conservar aparte la copia dañada.
@@ -75,12 +77,12 @@ Pulsa el nombre del algoritmo en «Copia». SafeCopy recuerda tu elección para 
 
 ## Pruébalo sin conectar una tarjeta
 
-1. [**Descarga SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg), abre el DMG y arrastra SafeCopy a Aplicaciones.
+1. [**Descarga SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg), abre el DMG y arrastra SafeCopy a Aplicaciones.
 2. Abre «Guía de copia» y practica con el material de ejemplo. La guía no lee ni modifica tus archivos.
 3. Busca una toma en «Biblioteca» y consulta en «Informes» dónde se guardó.
 
-**¿Ya lo usas?** En la versión de GitHub, abre «Ajustes → Actualizaciones» o cierra la app y sustitúyela por la nueva versión. Si la instalaste desde el [Mac App Store](https://apps.apple.com/app/id6834344181), actualízala desde la tienda. Conviene mantener el mismo canal porque las dos versiones pueden guardar el historial local por separado.
+**¿Ya lo usas?** En la edición de GitHub, abre «Ajustes → Actualizaciones». Si tienes la compilación 9 de la versión 1.1.0, la app no te avisará porque el número de versión sigue siendo el mismo. Espera a que terminen la copia y la verificación, cierra SafeCopy y sustituye la app con el DMG de arriba. Si la instalaste desde el [Mac App Store](https://apps.apple.com/app/id6834344181), actualízala desde la tienda. Conviene mantener el mismo canal porque las dos versiones pueden guardar el historial local por separado.
 
-[Descarga alternativa en ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.zip) · [Ayuda](https://citizenlau.github.io/safecopy-support/support/) · [Comunicar un problema](https://github.com/citizenLAU/safecopy-support/issues) · [Privacidad](https://citizenlau.github.io/safecopy-support/privacy/)
+[Descarga alternativa en ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [Ayuda](https://citizenlau.github.io/safecopy-support/support/) · [Comunicar un problema](https://github.com/citizenLAU/safecopy-support/issues) · [Privacidad](https://citizenlau.github.io/safecopy-support/privacy/)
 
 Las capturas usan material de ejemplo y las velocidades son ilustrativas. En este repositorio se publican los instaladores y las notas de cada versión. Para recibir avisos, elige **Watch → Custom → Releases**.

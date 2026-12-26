@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
 
-[**下載 SafeCopy 1.1.0（DMG）**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg) · [看看這次更新了什麼](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0)
+[**下載 SafeCopy 1.1.0（10）· DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [看看這次更新了什麼](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)
 
 配備 Apple 晶片的 Mac · macOS 12 或以上版本 · 已通過 Apple 公證 · **免費，免註冊**
 
@@ -52,6 +52,8 @@ A003C0048.MXF 已通過驗證，下一個檔案 0049 還在驗證，0050 則剛�
 
 接回原卡和原硬碟，點「檢查並恢復」。內容一致的檔案會跳過，沒拷完的檔案會從頭拷，最後再逐一驗證。
 
+**1.1.0（10）** 會提早記錄續傳時建立的暫存檔。萬一恢復途中又強制結束 App，下次繼續任務時就更容易辨認並清理自己留下的空檔案。無法確認來源的檔案會留在原處。
+
 ![重新開啟 SafeCopy 後，檢查並恢復中斷的任務](images/1.1.0/zh-Hant/recovery.png)
 
 **過一陣子還能再檢查。** 只要本機報告保留完整的驗證紀錄，接上備份硬碟就能「重新驗證備份」。發現檔案遺失或損壞時，接回原始素材，符合條件的檔案可以「單獨補拷」。損壞的副本會另外保留。
@@ -75,12 +77,12 @@ A003C0048.MXF 已通過驗證，下一個檔案 0049 還在驗證，0050 則剛�
 
 ## 手邊沒卡，也能先試一遍
 
-1. [**下載 SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.dmg)，打開 DMG，將 SafeCopy 拖到「應用程式」。
+1. [**下載 SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg)，打開 DMG，將 SafeCopy 拖到「應用程式」。
 2. 點「拷貝引導」，用範例素材練習拷貝和驗證。練習不會讀寫你的素材。
 3. 到「素材庫」找一個鏡頭，再到「報告」看看當時拷到了哪裡。
 
-GitHub 版可到「設定 → 版本更新」檢查更新，也能先結束 App 再以新版取代。從 [Mac App Store](https://apps.apple.com/app/id6834344181) 安裝的使用者請透過商店更新。兩種版本的本機紀錄可能分開存放，建議沿用原本的安裝方式。
+GitHub 版可到「設定 → 版本更新」檢查更新。如果你用的是 1.1.0（9），兩版的版本號都是 1.1.0，App 不會提示這次更新。等拷貝和驗證完成後，請結束 SafeCopy，再用上方的 DMG 取代原本的 App。從 [Mac App Store](https://apps.apple.com/app/id6834344181) 安裝的使用者請透過商店更新。兩種版本的本機紀錄可能分開存放，建議沿用原本的安裝方式。
 
-[備用 ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0/SafeCopy-1.1.0-arm64.zip) · [使用說明](https://citizenlau.github.io/safecopy-support/support/) · [回報問題](https://github.com/citizenLAU/safecopy-support/issues) · [隱私權政策](https://citizenlau.github.io/safecopy-support/privacy/)
+[備用 ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [使用說明](https://citizenlau.github.io/safecopy-support/support/) · [回報問題](https://github.com/citizenLAU/safecopy-support/issues) · [隱私權政策](https://citizenlau.github.io/safecopy-support/privacy/)
 
 畫面採用範例素材，圖中速度僅供示範。這個儲存庫用來發布安裝檔和更新說明。想收到新版通知，可以選 **Watch → Custom → Releases**。
