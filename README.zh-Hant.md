@@ -1,10 +1,15 @@
 # SafeCopy · 給攝影師的 Mac 記憶卡備份工具
 
-[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
+[简体中文](README.md) · **繁體中文** · [English](README.en.md) · [Español](README.es.md)
 
-[**下載 SafeCopy 1.1.0（10）· DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [看看這次更新了什麼](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)
+僅適用於配備 Apple 晶片的 Mac · **免費，免註冊** · 已通過 Apple 公證 · [更新說明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
-配備 Apple 晶片的 Mac · macOS 12 或以上版本 · 已通過 Apple 公證 · **免費，免註冊**
+| 你的 Mac | 建議版本 | 下載 |
+| --- | --- | --- |
+| **macOS 26 或以上版本** | **1.1.1（11）** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| macOS 12–15 | 1.1.0（10） | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+**1.1.1 需要 macOS 26 或以上版本。** 想看清楚長檔名和驗證進度，可以在「顯示」選單中放大畫面。頂端導覽列維持原本的大小，「依次」「並行」和驗證演算法按鈕會跟著內容一起縮放，全程使用 Mac 原生控制項。
 
 ## 這張卡可以格式化了嗎？
 
@@ -38,7 +43,7 @@ A003C0048.MXF 已通過驗證，下一個檔案 0049 還在驗證，0050 則剛�
 
 讀卡機、連接埠和硬碟還有餘裕，就選「並行」。如果多張卡共用的擴充座或硬碟已經滿載，可以改選「依次」。任務數代表要做幾份拷貝，實際速度取決於設備。
 
-**1.1.0 可以為每項任務分別選擇內容。** 存檔用的硬碟選「全部檔案」，保留相機目錄和附屬檔案。交給剪輯師的那顆可以只拷影片和音訊。只選部分類型的副本不能當作整卡備份。
+**每項任務都可以分別選擇拷貝內容。** 存檔用的硬碟選「全部檔案」，保留相機目錄和附屬檔案。交給剪輯師的那顆可以只拷影片和音訊。只選部分類型的副本不能當作整卡備份。
 
 ## 「上次拍日出的那個鏡頭，放在哪顆硬碟？」
 
@@ -52,7 +57,7 @@ A003C0048.MXF 已通過驗證，下一個檔案 0049 還在驗證，0050 則剛�
 
 接回原卡和原硬碟，點「檢查並恢復」。內容一致的檔案會跳過，沒拷完的檔案會從頭拷，最後再逐一驗證。
 
-**1.1.0（10）** 會提早記錄續傳時建立的暫存檔。萬一恢復途中又強制結束 App，下次繼續任務時就更容易辨認並清理自己留下的空檔案。無法確認來源的檔案會留在原處。
+SafeCopy 會在續傳時記錄自己建立的暫存檔。萬一恢復途中又強制結束 App，下次繼續任務時就更容易辨認並清理自己留下的空檔案。無法確認來源的檔案會留在原處。
 
 ![重新開啟 SafeCopy 後，檢查並恢復中斷的任務](images/1.1.0/zh-Hant/recovery.png)
 
@@ -77,12 +82,12 @@ A003C0048.MXF 已通過驗證，下一個檔案 0049 還在驗證，0050 則剛�
 
 ## 手邊沒卡，也能先試一遍
 
-1. [**下載 SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg)，打開 DMG，將 SafeCopy 拖到「應用程式」。
+1. 依上表選擇適合系統的 DMG，打開後將 SafeCopy 拖到「應用程式」。
 2. 點「拷貝引導」，用範例素材練習拷貝和驗證。練習不會讀寫你的素材。
 3. 到「素材庫」找一個鏡頭，再到「報告」看看當時拷到了哪裡。
 
-GitHub 版可到「設定 → 版本更新」檢查更新。如果你用的是 1.1.0（9），兩版的版本號都是 1.1.0，App 不會提示這次更新。等拷貝和驗證完成後，請結束 SafeCopy，再用上方的 DMG 取代原本的 App。從 [Mac App Store](https://apps.apple.com/app/id6834344181) 安裝的使用者請透過商店更新。兩種版本的本機紀錄可能分開存放，建議沿用原本的安裝方式。
+**已經在用 GitHub 版？** 等拷貝和驗證完成後，結束 SafeCopy，再用適合系統的 DMG 取代原本的 App。使用 macOS 12–15 的朋友可以繼續用 1.1.0（10）。從 [Mac App Store](https://apps.apple.com/app/id6834344181) 安裝的使用者請透過商店更新，兩種版本的本機紀錄可能分開存放。
 
-[備用 ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [使用說明](https://citizenlau.github.io/safecopy-support/support/) · [回報問題](https://github.com/citizenLAU/safecopy-support/issues) · [隱私權政策](https://citizenlau.github.io/safecopy-support/privacy/)
+[使用說明](https://citizenlau.github.io/safecopy-support/support/) · [回報問題](https://github.com/citizenLAU/safecopy-support/issues) · [隱私權政策](https://citizenlau.github.io/safecopy-support/privacy/)
 
 畫面採用範例素材，圖中速度僅供示範。這個儲存庫用來發布安裝檔和更新說明。想收到新版通知，可以選 **Watch → Custom → Releases**。

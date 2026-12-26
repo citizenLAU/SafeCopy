@@ -1,14 +1,21 @@
 # SafeCopy · 给摄影师的 Mac 拷卡工具
 
-[**下载 SafeCopy 1.1.0（10）· DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg)　·　[这次更新了什么](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)　·　[繁體中文](README.zh-Hant.md)　[English](README.en.md)　[Español](README.es.md)
+**简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
 
-Apple 芯片 Mac · macOS 12 或更高版本 · 已通过 Apple 公证 · **免费，无需注册**
+仅适用于 Apple 芯片 Mac · **免费，无需注册** · 已通过 Apple 公证 · [更新说明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+
+| 你的 Mac | 推荐版本 | 下载 |
+| --- | --- | --- |
+| **macOS 26 及以上** | **1.1.1（11）** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| macOS 12–15 | 1.1.0（10） | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+**1.1.1 需要 macOS 26 或更高版本。** 想看清长文件名或校验进度，在「显示」里放大就行。顶部导航保持原来的大小，「依次」「并行」和校验算法按钮会跟着内容一起缩放，始终保持 Mac 原生样式。
 
 ## 这张卡可以格了吗？
 
 收工的时候，最难回答的就是这句话。尤其是电脑上明明已经显示「拷贝完成」了。
 
-我给这个版本做测试时，特意把副本里的一个字节改掉。文件名没变，大小也没变。光看 Finder，我根本看不出来。拍了一整天，我也不可能把每条片子再看两遍。
+我之前做测试时，特意把副本里的一个字节改掉。文件名没变，大小也没变。光看 Finder，我根本看不出来。拍了一整天，我也不可能把每条片子再看两遍。
 
 这就是我做 SafeCopy 的原因。**看下面第一行。蓝色的拷贝到了 100%，绿色的校验才到 58%。这时候，我会把卡留着。**
 
@@ -42,7 +49,7 @@ SafeCopy 会读回备份里的文件，逐个跟源文件的校验值比对。�
 
 读卡器、接口和目标盘还有余量时，可以选「并行」。如果几张卡共用一个扩展坞，或者目标盘已经写满带宽，选「依次」也很合适。任务数表示要做几份拷贝，实际速度取决于设备。
 
-**1.1.0 还可以给每项任务单独选「拷贝范围」。** 我的存档盘选「全部文件」，保留相机目录和附属文件。另一块盘给剪辑师，按需要选视频和音频。只拷了选中的类型，就别把这份当作整卡备份。
+**每项任务都可以单独选「拷贝范围」。** 我的存档盘选「全部文件」，保留相机目录和附属文件。另一块盘给剪辑师，按需要选视频和音频。只拷了选中的类型，就别把这份当作整卡备份。
 
 遇到能识别出机型的卡，可以按机型看照片和视频数量，也可以用机型给备份文件夹命名。认不出机型也照常拷贝和校验。
 
@@ -60,7 +67,7 @@ SafeCopy 会读回备份里的文件，逐个跟源文件的校验值比对。�
 
 接回原卡和原盘，点「检查并恢复」。已经拷完、内容一致的文件会跳过，没拷完的单个文件从头拷，最后再校验。整批任务不用从第一条重新来。
 
-**1.1.0（10）** 会更早记下这次续传用了哪个临时文件。哪怕中途又强退了一次，继续任务时也更容易认出并清理自己留下的空文件。无法确认归属的文件，SafeCopy 会留在原处。
+续传时，SafeCopy 会记录自己创建的临时文件。哪怕中途又强退了一次，继续任务时也更容易认出并清理自己留下的空文件。无法确认归属的文件，SafeCopy 会留在原处。
 
 ![重新打开 SafeCopy 后，可检查上次意外中断的四项任务并恢复](images/1.1.0/zh-Hans/recovery.png)
 
@@ -89,12 +96,12 @@ SafeCopy 会读回备份里的文件，逐个跟源文件的校验值比对。�
 
 ## 手边没卡，也可以先试一遍
 
-1. [**下载 SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg)，打开 DMG，把 SafeCopy 拖到「应用程序」。
-2. 打开「拷卡引导」，用示例素材试一次两卡双备份。练习不会改动你的真卡。
-3. 接着去「素材库」找回一条镜头，再到「报告」看它当时拷去了哪块盘。
+1. 按上表选择适合系统的 DMG，打开后把 SafeCopy 拖到「应用程序」。
+2. 点「拷卡引导」，拿示例素材试一次两卡双备份。练习不会改动你的真卡。
+3. 去「素材库」找回一条镜头，再到「报告」看它当时拷去了哪块盘。
 
-**已经在用 GitHub 版？** 旧版可在「设置 → 版本更新」检查更新。如果你装的是 1.1.0（9），两个版本都叫 1.1.0，应用内不会提示这次更新。等拷贝和校验结束，退出 SafeCopy，用上面的 DMG 替换原应用即可。通过 [Mac App Store](https://apps.apple.com/app/id6834344181) 安装的用户请在商店更新。两种渠道的本地记录可能分开存放，建议沿用原渠道。
+**已经在用 GitHub 版？** 等拷贝和校验都结束，退出 SafeCopy，再用对应的 DMG 替换原应用。用 macOS 12–15 的朋友，已经装了 1.1.0（10）就可以继续用。通过 [Mac App Store](https://apps.apple.com/app/id6834344181) 安装的用户请在商店更新，两种渠道的本地记录可能分开存放。
 
-[备用 ZIP 下载](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [使用帮助](https://citizenlau.github.io/safecopy-support/support/) · [反馈问题](https://github.com/citizenLAU/safecopy-support/issues) · [隐私政策](https://citizenlau.github.io/safecopy-support/privacy/)
+[使用帮助](https://citizenlau.github.io/safecopy-support/support/) · [反馈问题](https://github.com/citizenLAU/safecopy-support/issues) · [隐私政策](https://citizenlau.github.io/safecopy-support/privacy/)
 
 截图使用示例素材，图中速度仅用于演示。这个仓库用来发布安装包和更新说明。想收到新版通知，可以点 **Watch → Custom → Releases**。

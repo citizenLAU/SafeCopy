@@ -2,9 +2,14 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English** · [Español](README.es.md)
 
-[**Download SafeCopy 1.1.0 (build 10) for Mac**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)
+Apple silicon only · **Free, no account required** · Notarized by Apple · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
-Apple silicon · macOS 12 or later · Notarized by Apple · **Free, no account required**
+| Your Mac | Recommended version | Download |
+| --- | --- | --- |
+| **macOS 26 or later** | **1.1.1 (build 11)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| macOS 12–15 | 1.1.0 (build 10) | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+**SafeCopy 1.1.1 requires macOS 26 or later.** Use **View → Zoom In** to read filenames and check progress. The navigation bar stays the same size. The Sequential, Parallel and checksum controls scale with the rest of the window and keep their native Mac appearance.
 
 ## “Can I format this card yet?”
 
@@ -25,7 +30,7 @@ Put the cards on the left and the drives on the right. SafeCopy sets up a job fo
 
 Run jobs in parallel when your readers and drives have bandwidth to spare. If the drives share a busy hub, try running them in sequence.
 
-**New in 1.1.0** — pick what goes to each drive. Keep **All files** for an archive with the original folders and sidecars. Send just video and audio to the editor. A filtered copy covers only the selected media types. When camera metadata is available, you can also see counts by model and use the model in folder names.
+**Pick what goes to each drive.** Keep **All files** for an archive with the original folders and sidecars. Send just video and audio to the editor. A filtered copy covers only the selected media types. When camera metadata is available, you can also see counts by model and use the model in folder names.
 
 <details>
 <summary><b>See which files have passed verification</b></summary>
@@ -46,7 +51,7 @@ Search the **Library** before you reach for a cable. Scan folders on older drive
 
 Reconnect the original card and drive. Review the interrupted jobs. SafeCopy skips files that still match, copies incomplete files again from the beginning and verifies the results.
 
-**Build 10** records temporary files earlier during recovery. If the app quits again, SafeCopy can more reliably identify and clean up its own empty files. It leaves files of uncertain origin in place.
+SafeCopy records the temporary files it creates during recovery. If the app quits again, SafeCopy can more reliably identify and clean up its own empty files. It leaves files of uncertain origin in place.
 
 ![Resume interrupted jobs after reconnecting the original devices](images/1.1.0/en-US/recovery.png)
 
@@ -63,10 +68,12 @@ Select jobs by date and export HTML or JSON with file locations and verification
 
 ## Try it without a card
 
-1. [Download the DMG](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) and drag SafeCopy into Applications.
-2. Follow the copy guide with sample files. Find the same clips in the Library, then open the report.
-3. Using the GitHub edition? Check for updates in Settings. If you have 1.1.0 (build 9), the updater sees the same version number and won’t prompt you. Wait for copying and verification to finish, quit SafeCopy, then use the DMG above to replace the app. If you installed from the [Mac App Store](https://apps.apple.com/app/id6834344181), update there. The two editions may store local records separately.
+1. Pick the DMG for your version of macOS from the table above. Open it and drag SafeCopy into Applications.
+2. Follow the Copy guide to back up two sample cards to two drives.
+3. Find a clip in the Library and open the report to see where it went.
 
-[ZIP download](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [Support](https://citizenlau.github.io/safecopy-support/support/) · [Feedback](https://github.com/citizenLAU/safecopy-support/issues) · [Privacy](https://citizenlau.github.io/safecopy-support/privacy/)
+**Already using the GitHub edition?** Wait for copying and verification to finish, quit SafeCopy and replace it with the app from the appropriate DMG. On macOS 12–15, you can keep using 1.1.0 (build 10). If you installed SafeCopy through the [Mac App Store](https://apps.apple.com/app/id6834344181), update it there. The two editions may store local records separately.
+
+[Support](https://citizenlau.github.io/safecopy-support/support/) · [Feedback](https://github.com/citizenLAU/safecopy-support/issues) · [Privacy](https://citizenlau.github.io/safecopy-support/privacy/)
 
 Screenshots show sample jobs. Speeds are illustrative. This repository hosts downloads and release notes. Choose **Watch → Custom → Releases** for update notifications.

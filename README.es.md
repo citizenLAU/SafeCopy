@@ -1,10 +1,15 @@
 # SafeCopy · Copia y verifica tus tarjetas en el Mac
 
-[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
+[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · **Español**
 
-[**Descargar SafeCopy 1.1.0 (compilación 10) · DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [Novedades de esta versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.0-10)
+Solo para Mac con chip de Apple · **Gratis y sin registro** · App notarizada por Apple · [Notas de la versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
-Mac con chip de Apple · macOS 12 o posterior · App notarizada por Apple · **Gratis y sin registro**
+| Tu Mac | Versión recomendada | Descarga |
+| --- | --- | --- |
+| **macOS 26 o posterior** | **1.1.1 (compilación 11)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| macOS 12–15 | 1.1.0 (compilación 10) | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+**SafeCopy 1.1.1 requiere macOS 26 o posterior.** Usa **Visualización → Acercar** para leer los nombres de archivo y ver el progreso. La barra de navegación conserva su tamaño. Los controles «En serie», «En paralelo» y el selector del algoritmo se amplían con el contenido y mantienen el aspecto nativo de macOS.
 
 ## ¿Ya puedo formatear esta tarjeta?
 
@@ -38,7 +43,7 @@ Suelo grabar en tarjetas SD. A menudo, una sola tarjeta se lee mucho más despac
 
 Elige **En paralelo** si los lectores, los puertos y los discos aún tienen margen. Si varias tarjetas comparten un concentrador saturado o el disco ya escribe a su máxima velocidad, prueba **En serie**. El número de tareas indica cuántas copias se harán. La velocidad depende del equipo.
 
-**En la versión 1.1.0 puedes elegir qué copiar en cada tarea.** Para archivar la tarjeta completa, elige «Todos los archivos». Así conservas las carpetas de la cámara y los archivos auxiliares. Para montaje puedes enviar solo vídeo y audio a otro disco. Esa selección parcial no sustituye a la copia completa.
+**Puedes elegir qué copiar en cada tarea.** Para archivar la tarjeta completa, elige «Todos los archivos». Así conservas las carpetas de la cámara y los archivos auxiliares. Para montaje puedes enviar solo vídeo y audio a otro disco. Esa selección parcial no sustituye a la copia completa.
 
 ## ¿En qué disco quedó aquella toma del amanecer?
 
@@ -52,7 +57,7 @@ También funciona con proyectos anteriores. Escanea las carpetas una vez o impor
 
 Vuelve a conectar la tarjeta y el disco originales y pulsa «Comprobar y reanudar». SafeCopy conserva los archivos que coinciden, vuelve a copiar desde el principio los que quedaron a medias y al final verifica todos los archivos.
 
-**La compilación 10** registra antes los archivos temporales al reanudar una copia. Si la app vuelve a cerrarse inesperadamente, puede identificar y eliminar con mayor fiabilidad los archivos vacíos que creó. Conserva los archivos cuyo origen no puede confirmar.
+SafeCopy registra los archivos temporales que crea al reanudar la copia. Si la app vuelve a cerrarse inesperadamente, puede identificar y eliminar con mayor fiabilidad los archivos vacíos que creó. Conserva los archivos cuyo origen no puede confirmar.
 
 ![Al abrir SafeCopy puedes revisar y reanudar las cuatro tareas interrumpidas](images/1.1.0/es-ES/recovery.png)
 
@@ -77,12 +82,12 @@ Pulsa el nombre del algoritmo en «Copia». SafeCopy recuerda tu elección para 
 
 ## Pruébalo sin conectar una tarjeta
 
-1. [**Descarga SafeCopy 1.1.0**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg), abre el DMG y arrastra SafeCopy a Aplicaciones.
+1. Elige en la tabla el DMG para tu versión de macOS. Ábrelo y arrastra SafeCopy a Aplicaciones.
 2. Abre «Guía de copia» y practica con el material de ejemplo. La guía no lee ni modifica tus archivos.
 3. Busca una toma en «Biblioteca» y consulta en «Informes» dónde se guardó.
 
-**¿Ya lo usas?** En la edición de GitHub, abre «Ajustes → Actualizaciones». Si tienes la compilación 9 de la versión 1.1.0, la app no te avisará porque el número de versión sigue siendo el mismo. Espera a que terminen la copia y la verificación, cierra SafeCopy y sustituye la app con el DMG de arriba. Si la instalaste desde el [Mac App Store](https://apps.apple.com/app/id6834344181), actualízala desde la tienda. Conviene mantener el mismo canal porque las dos versiones pueden guardar el historial local por separado.
+**¿Ya usas la edición de GitHub?** Espera a que terminen la copia y la verificación, cierra SafeCopy y sustituye la app con la del DMG correspondiente. Si usas macOS 12–15, puedes seguir con la versión 1.1.0 (compilación 10). Si la instalaste desde el [Mac App Store](https://apps.apple.com/app/id6834344181), actualízala desde la tienda. Las dos ediciones pueden guardar el historial local por separado.
 
-[Descarga alternativa en ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) · [Ayuda](https://citizenlau.github.io/safecopy-support/support/) · [Comunicar un problema](https://github.com/citizenLAU/safecopy-support/issues) · [Privacidad](https://citizenlau.github.io/safecopy-support/privacy/)
+[Ayuda](https://citizenlau.github.io/safecopy-support/support/) · [Comunicar un problema](https://github.com/citizenLAU/safecopy-support/issues) · [Privacidad](https://citizenlau.github.io/safecopy-support/privacy/)
 
 Las capturas usan material de ejemplo y las velocidades son ilustrativas. En este repositorio se publican los instaladores y las notas de cada versión. Para recibir avisos, elige **Watch → Custom → Releases**.
