@@ -1,15 +1,36 @@
-# SafeCopy · Copia y verifica tus tarjetas en el Mac
+# SafeCopy · Copia y verifica tus tarjetas
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · **Español**
 
-Solo para Mac con chip de Apple · **Gratis y sin registro** · App notarizada por Apple · [Notas de la versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+**Gratis y sin registro** · [Mac · versión estable](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows · versión beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+## Mac · versión estable
+
+Solo para Mac con chip de Apple · App notarizada por Apple · [Notas de la versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
 | Tu Mac | Versión recomendada | Descarga |
 | --- | --- | --- |
 | **macOS 26 o posterior** | **1.1.1 (compilación 11)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
 | macOS 12–15 | 1.1.0 (compilación 10) | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
 
-**SafeCopy 1.1.1 requiere macOS 26 o posterior.** Usa **Visualización → Acercar** para leer los nombres de archivo y ver el progreso. La barra de navegación conserva su tamaño. Los controles «En serie», «En paralelo» y el selector del algoritmo se amplían con el contenido y mantienen el aspecto nativo de macOS.
+Usa **Visualización → Acercar** para leer los nombres de archivo y ver el progreso. La barra de navegación conserva su tamaño. Los controles «En serie», «En paralelo» y el selector del algoritmo se amplían con el contenido y mantienen el aspecto nativo de macOS.
+
+## Windows · versión beta · 1.1.1 Beta 1
+
+**Windows 10 / 11 · x64 (Intel / AMD)**
+
+[**Instalador EXE**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-Setup.exe) · [**ZIP portátil**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-portable.zip) · [Notas de la beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+> La versión para Windows no está firmada. Se ha probado en Wine y falta validarla en un PC con Windows. Usa material que ya tenga otra copia de seguridad y conserva la tarjeta original.
+
+<details>
+<summary>Ver la interfaz de Windows</summary>
+
+![Ver la interfaz de Windows](images/windows/1.1.1-beta.1/workspace.png)
+
+</details>
+
+_Las capturas de las funciones que aparecen a continuación corresponden a la versión estable para Mac._
 
 ## ¿Ya puedo formatear esta tarjeta?
 
@@ -82,11 +103,11 @@ Pulsa el nombre del algoritmo en «Copia». SafeCopy recuerda tu elección para 
 
 ## Pruébalo sin conectar una tarjeta
 
-1. Elige en la tabla el DMG para tu versión de macOS. Ábrelo y arrastra SafeCopy a Aplicaciones.
+1. **Mac** — Abre el DMG correspondiente y arrastra SafeCopy a Aplicaciones. **Windows** — Ejecuta el instalador o descomprime todo el ZIP y abre SafeCopy.exe.
 2. Abre «Guía de copia» y practica con el material de ejemplo. La guía no lee ni modifica tus archivos.
 3. Busca una toma en «Biblioteca» y consulta en «Informes» dónde se guardó.
 
-**¿Ya usas la edición de GitHub?** Espera a que terminen la copia y la verificación, cierra SafeCopy y sustituye la app con la del DMG correspondiente. Si usas macOS 12–15, puedes seguir con la versión 1.1.0 (compilación 10). Si la instalaste desde el [Mac App Store](https://apps.apple.com/app/id6834344181), actualízala desde la tienda. Las dos ediciones pueden guardar el historial local por separado.
+**Actualizar en Mac** Espera a que terminen la copia y la verificación, cierra SafeCopy y sustituye la app con la del DMG correspondiente. Si usas macOS 12–15, puedes seguir con la versión 1.1.0 (compilación 10). Si la instalaste desde el [Mac App Store](https://apps.apple.com/app/id6834344181), actualízala desde la tienda. Las dos ediciones pueden guardar el historial local por separado.
 
 [Ayuda](https://citizenlau.github.io/safecopy-support/support/) · [Comunicar un problema](https://github.com/citizenLAU/safecopy-support/issues) · [Privacidad](https://citizenlau.github.io/safecopy-support/privacy/)
 

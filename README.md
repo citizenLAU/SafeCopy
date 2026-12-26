@@ -1,15 +1,36 @@
-# SafeCopy · 给摄影师的 Mac 拷卡工具
+# SafeCopy · 给摄影师的拷卡工具
 
 **简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
 
-仅适用于 Apple 芯片 Mac · **免费，无需注册** · 已通过 Apple 公证 · [更新说明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+**免费，无需注册** · [Mac 正式版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows 测试版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+## Mac 正式版
+
+仅适用于 Apple 芯片 Mac · 已通过 Apple 公证 · [更新说明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
 | 你的 Mac | 推荐版本 | 下载 |
 | --- | --- | --- |
 | **macOS 26 及以上** | **1.1.1（11）** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
 | macOS 12–15 | 1.1.0（10） | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
 
-**1.1.1 需要 macOS 26 或更高版本。** 想看清长文件名或校验进度，在「显示」里放大就行。顶部导航保持原来的大小，「依次」「并行」和校验算法按钮会跟着内容一起缩放，始终保持 Mac 原生样式。
+想看清长文件名或校验进度，在「显示」里放大就行。顶部导航保持原来的大小，「依次」「并行」和校验算法按钮会跟着内容一起缩放，始终保持 Mac 原生样式。
+
+## Windows 测试版 · 1.1.1 Beta 1
+
+**Windows 10 / 11 · x64 (Intel / AMD)**
+
+[**安装版 EXE**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-Setup.exe) · [**免安装 ZIP**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-portable.zip) · [测试说明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+> Windows 版尚未签名，已在 Wine 环境测试，仍待 Windows 真机验证。请先用已有备份的素材试用，保留原卡。
+
+<details>
+<summary>预览 Windows 工作区</summary>
+
+![预览 Windows 工作区](images/windows/1.1.1-beta.1/workspace.png)
+
+</details>
+
+_下方功能截图来自 Mac 正式版。_
 
 ## 这张卡可以格了吗？
 
@@ -96,11 +117,11 @@ SafeCopy 会读回备份里的文件，逐个跟源文件的校验值比对。�
 
 ## 手边没卡，也可以先试一遍
 
-1. 按上表选择适合系统的 DMG，打开后把 SafeCopy 拖到「应用程序」。
+1. **Mac** 打开对应的 DMG，把 SafeCopy 拖到「应用程序」。**Windows** 运行安装版，或完整解压 ZIP 后打开 SafeCopy.exe。
 2. 点「拷卡引导」，拿示例素材试一次两卡双备份。练习不会改动你的真卡。
 3. 去「素材库」找回一条镜头，再到「报告」看它当时拷去了哪块盘。
 
-**已经在用 GitHub 版？** 等拷贝和校验都结束，退出 SafeCopy，再用对应的 DMG 替换原应用。用 macOS 12–15 的朋友，已经装了 1.1.0（10）就可以继续用。通过 [Mac App Store](https://apps.apple.com/app/id6834344181) 安装的用户请在商店更新，两种渠道的本地记录可能分开存放。
+**在 Mac 上更新** 等拷贝和校验都结束，退出 SafeCopy，再用对应的 DMG 替换原应用。用 macOS 12–15 的朋友，已经装了 1.1.0（10）就可以继续用。通过 [Mac App Store](https://apps.apple.com/app/id6834344181) 安装的用户请在商店更新，两种渠道的本地记录可能分开存放。
 
 [使用帮助](https://citizenlau.github.io/safecopy-support/support/) · [反馈问题](https://github.com/citizenLAU/safecopy-support/issues) · [隐私政策](https://citizenlau.github.io/safecopy-support/privacy/)
 

@@ -1,15 +1,36 @@
-# SafeCopy · Verified camera card backups for Mac
+# SafeCopy · Verified camera card backups
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English** · [Español](README.es.md)
 
-Apple silicon only · **Free, no account required** · Notarized by Apple · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+**Free, no account required** · [Mac stable release](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+## Mac stable release
+
+Apple silicon only · Notarized by Apple · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
 | Your Mac | Recommended version | Download |
 | --- | --- | --- |
 | **macOS 26 or later** | **1.1.1 (build 11)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
 | macOS 12–15 | 1.1.0 (build 10) | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
 
-**SafeCopy 1.1.1 requires macOS 26 or later.** Use **View → Zoom In** to read filenames and check progress. The navigation bar stays the same size. The Sequential, Parallel and checksum controls scale with the rest of the window and keep their native Mac appearance.
+Use **View → Zoom In** to read filenames and check progress. The navigation bar stays the same size. The Sequential, Parallel and checksum controls scale with the rest of the window and keep their native Mac appearance.
+
+## Windows beta · 1.1.1 Beta 1
+
+**Windows 10 / 11 · x64 (Intel / AMD)**
+
+[**EXE installer**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-Setup.exe) · [**Portable ZIP**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-portable.zip) · [Beta notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+> The Windows build is unsigned. Testing so far has been in Wine. Physical Windows hardware is still untested. Try it with footage you already have backed up and keep the original card.
+
+<details>
+<summary>Preview the Windows workspace</summary>
+
+![Preview the Windows workspace](images/windows/1.1.1-beta.1/workspace.png)
+
+</details>
+
+_The feature screenshots below show the stable Mac release._
 
 ## “Can I format this card yet?”
 
@@ -68,11 +89,11 @@ Select jobs by date and export HTML or JSON with file locations and verification
 
 ## Try it without a card
 
-1. Pick the DMG for your version of macOS from the table above. Open it and drag SafeCopy into Applications.
+1. **Mac** — Open the matching DMG and drag SafeCopy into Applications. **Windows** — Run the installer or extract the entire ZIP and open SafeCopy.exe.
 2. Follow the Copy guide to back up two sample cards to two drives.
 3. Find a clip in the Library and open the report to see where it went.
 
-**Already using the GitHub edition?** Wait for copying and verification to finish, quit SafeCopy and replace it with the app from the appropriate DMG. On macOS 12–15, you can keep using 1.1.0 (build 10). If you installed SafeCopy through the [Mac App Store](https://apps.apple.com/app/id6834344181), update it there. The two editions may store local records separately.
+**Updating on Mac** Wait for copying and verification to finish, quit SafeCopy and replace it with the app from the appropriate DMG. On macOS 12–15, you can keep using 1.1.0 (build 10). If you installed SafeCopy through the [Mac App Store](https://apps.apple.com/app/id6834344181), update it there. The two editions may store local records separately.
 
 [Support](https://citizenlau.github.io/safecopy-support/support/) · [Feedback](https://github.com/citizenLAU/safecopy-support/issues) · [Privacy](https://citizenlau.github.io/safecopy-support/privacy/)
 

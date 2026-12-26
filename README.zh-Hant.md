@@ -1,15 +1,36 @@
-# SafeCopy · 給攝影師的 Mac 記憶卡備份工具
+# SafeCopy · 給攝影師的記憶卡備份工具
 
 [简体中文](README.md) · **繁體中文** · [English](README.en.md) · [Español](README.es.md)
 
-僅適用於配備 Apple 晶片的 Mac · **免費，免註冊** · 已通過 Apple 公證 · [更新說明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+**免費，免註冊** · [Mac 正式版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows 測試版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+## Mac 正式版
+
+僅適用於配備 Apple 晶片的 Mac · 已通過 Apple 公證 · [更新說明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
 
 | 你的 Mac | 建議版本 | 下載 |
 | --- | --- | --- |
 | **macOS 26 或以上版本** | **1.1.1（11）** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
 | macOS 12–15 | 1.1.0（10） | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
 
-**1.1.1 需要 macOS 26 或以上版本。** 想看清楚長檔名和驗證進度，可以在「顯示」選單中放大畫面。頂端導覽列維持原本的大小，「依次」「並行」和驗證演算法按鈕會跟著內容一起縮放，全程使用 Mac 原生控制項。
+想看清楚長檔名和驗證進度，可以在「顯示」選單中放大畫面。頂端導覽列維持原本的大小，「依次」「並行」和驗證演算法按鈕會跟著內容一起縮放，全程使用 Mac 原生控制項。
+
+## Windows 測試版 · 1.1.1 Beta 1
+
+**Windows 10 / 11 · x64 (Intel / AMD)**
+
+[**安裝版 EXE**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-Setup.exe) · [**免安裝 ZIP**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1-win-beta.1/SafeCopy-1.1.1-win-x64-beta-portable.zip) · [測試說明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+
+> Windows 版尚未簽署，已在 Wine 環境測試，仍待 Windows 實機驗證。請先用已有備份的素材試用，保留原卡。
+
+<details>
+<summary>預覽 Windows 工作區</summary>
+
+![預覽 Windows 工作區](images/windows/1.1.1-beta.1/workspace.png)
+
+</details>
+
+_下方功能截圖來自 Mac 正式版。_
 
 ## 這張卡可以格式化了嗎？
 
@@ -82,11 +103,11 @@ SafeCopy 會在續傳時記錄自己建立的暫存檔。萬一恢復途中又�
 
 ## 手邊沒卡，也能先試一遍
 
-1. 依上表選擇適合系統的 DMG，打開後將 SafeCopy 拖到「應用程式」。
+1. **Mac** 打開對應的 DMG，將 SafeCopy 拖到「應用程式」。**Windows** 執行安裝程式，或完整解壓縮 ZIP 後開啟 SafeCopy.exe。
 2. 點「拷貝引導」，用範例素材練習拷貝和驗證。練習不會讀寫你的素材。
 3. 到「素材庫」找一個鏡頭，再到「報告」看看當時拷到了哪裡。
 
-**已經在用 GitHub 版？** 等拷貝和驗證完成後，結束 SafeCopy，再用適合系統的 DMG 取代原本的 App。使用 macOS 12–15 的朋友可以繼續用 1.1.0（10）。從 [Mac App Store](https://apps.apple.com/app/id6834344181) 安裝的使用者請透過商店更新，兩種版本的本機紀錄可能分開存放。
+**在 Mac 上更新** 等拷貝和驗證完成後，結束 SafeCopy，再用適合系統的 DMG 取代原本的 App。使用 macOS 12–15 的朋友可以繼續用 1.1.0（10）。從 [Mac App Store](https://apps.apple.com/app/id6834344181) 安裝的使用者請透過商店更新，兩種版本的本機紀錄可能分開存放。
 
 [使用說明](https://citizenlau.github.io/safecopy-support/support/) · [回報問題](https://github.com/citizenLAU/safecopy-support/issues) · [隱私權政策](https://citizenlau.github.io/safecopy-support/privacy/)
 
