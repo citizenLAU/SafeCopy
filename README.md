@@ -2,16 +2,18 @@
 
 **简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Español](README.es.md)
 
-**免费，无需注册** · [Mac 正式版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows 测试版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+**免费，无需注册** · [Mac 正式版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.2) · [Windows 测试版](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
 
 ## Mac 正式版
 
-仅适用于 Apple 芯片 Mac · 已通过 Apple 公证 · [更新说明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+仅适用于 Apple 芯片 Mac · 已通过 Apple 公证 · [更新说明](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.2)
 
 | 你的 Mac | 推荐版本 | 下载 |
 | --- | --- | --- |
-| **macOS 26 及以上** | **1.1.1（11）** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| **macOS 26 及以上** | **1.1.2（12）** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.2/SafeCopy-1.1.2-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.2/SafeCopy-1.1.2-arm64.zip) |
 | macOS 12–15 | 1.1.0（10） | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+顶部「拷卡、素材库、报告」和「依次、并行」的选中项统一为暖橙色，深色和浅色主题都保留 Mac 原生外观。
 
 想看清长文件名或校验进度，在「显示」里放大就行。顶部导航保持原来的大小，「依次」「并行」和校验算法按钮会跟着内容一起缩放，始终保持 Mac 原生样式。
 

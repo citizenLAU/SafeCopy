@@ -2,16 +2,18 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · **Español**
 
-**Gratis y sin registro** · [Mac · versión estable](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows · versión beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+**Gratis y sin registro** · [Mac · versión estable](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.2) · [Windows · versión beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
 
 ## Mac · versión estable
 
-Solo para Mac con chip de Apple · App notarizada por Apple · [Notas de la versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+Solo para Mac con chip de Apple · App notarizada por Apple · [Notas de la versión](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.2)
 
 | Tu Mac | Versión recomendada | Descarga |
 | --- | --- | --- |
-| **macOS 26 o posterior** | **1.1.1 (compilación 11)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| **macOS 26 o posterior** | **1.1.2 (compilación 12)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.2/SafeCopy-1.1.2-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.2/SafeCopy-1.1.2-arm64.zip) |
 | macOS 12–15 | 1.1.0 (compilación 10) | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+Las opciones «Copia», «Biblioteca», «Informes», «En serie» y «En paralelo» se resaltan en naranja tanto en el tema claro como en el oscuro. Los controles conservan el aspecto nativo de macOS.
 
 Usa **Visualización → Acercar** para leer los nombres de archivo y ver el progreso. La barra de navegación conserva su tamaño. Los controles «En serie», «En paralelo» y el selector del algoritmo se amplían con el contenido y mantienen el aspecto nativo de macOS.
 

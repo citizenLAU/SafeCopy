@@ -2,16 +2,18 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English** · [Español](README.es.md)
 
-**Free, no account required** · [Mac stable release](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1) · [Windows beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
+**Free, no account required** · [Mac stable release](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.2) · [Windows beta](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1-win-beta.1)
 
 ## Mac stable release
 
-Apple silicon only · Notarized by Apple · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.1)
+Apple silicon only · Notarized by Apple · [Release notes](https://github.com/citizenLAU/SafeCopy/releases/tag/v1.1.2)
 
 | Your Mac | Recommended version | Download |
 | --- | --- | --- |
-| **macOS 26 or later** | **1.1.1 (build 11)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.1/SafeCopy-1.1.1-arm64.zip) |
+| **macOS 26 or later** | **1.1.2 (build 12)** | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.2/SafeCopy-1.1.2-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.2/SafeCopy-1.1.2-arm64.zip) |
 | macOS 12–15 | 1.1.0 (build 10) | [**DMG**](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.dmg) · [ZIP](https://github.com/citizenLAU/SafeCopy/releases/download/v1.1.0-10/SafeCopy-1.1.0-arm64.zip) |
+
+Copy, Library, Reports, Sequential and Parallel now use a consistent warm orange selection in both light and dark themes. The controls keep their native Mac appearance.
 
 Use **View → Zoom In** to read filenames and check progress. The navigation bar stays the same size. The Sequential, Parallel and checksum controls scale with the rest of the window and keep their native Mac appearance.
 
